@@ -1,13 +1,13 @@
 {
-  "app": "ProfileTools",
-  "version": "2611.28.04",
-  "fileVersion": "2611.28.4.0",
-  "published": "2026-11-28T10:04:53Z",
-  "notes": "Fixes\n- FSLogix Log Diagnostics: messages no longer cut off; error text for events",
-  "exe": {
-    "name": "ProfileTools.exe",
-    "url": "https://github.com/virtualwebber/Profile-Tools/releases/download/v2611.28.04/ProfileTools.exe",
-    "sha256": "80A90D9DA8FECE9F0EC5C26DCD10B7ECEAE10BBF04C45D5C93343E100C7303F9",
-    "size": 62191832
-  }
+    "app":  "ProfileTools",
+    "version":  "2611.29.01",
+    "fileVersion":  "2611.29.1.0",
+    "published":  "2026-11-29T09:29:37Z",
+    "notes":  "Features\n- FSLogix Log Diagnostics: Include warnings / Show timeline on their own tabs, apply straight away\n- Tools menu in the header, as in the dashboard",
+    "exe":  {
+                "name":  "ProfileTools.exe",
+                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2611.29.01/ProfileTools.exe",
+                "sha256":  "0D9BB490A3E31662F422CA77815B3753292342CBA851613BE28FB9D53FA2CF77",
+                "size":  62192912
+            }
 }

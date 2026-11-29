@@ -1,6 +1,6 @@
-# AVD Profile Tools 2611.28.04
+# AVD Profile Tools 2611.29.01
 
-**Release Date** 28 November 2026
+**Release Date** 29 November 2026
 
 ---
 
@@ -40,10 +40,12 @@ Digitally signed using DigiCert.
 
 **Checksums**
 
-SHA256 - 80A90D9DA8FECE9F0EC5C26DCD10B7ECEAE10BBF04C45D5C93343E100C7303F9
+SHA256 - 0D9BB490A3E31662F422CA77815B3753292342CBA851613BE28FB9D53FA2CF77
 
 **VirusTotal Result**
 
-This build was not scanned.
+https://www.virustotal.com/gui/file/0d9bb490a3e31662f422ca77815b3753292342cba851613be28fb9d53fa2cf77/detection
+
+0 malicious / 0 suspicious of 67 engines
 
 To check a download: `Get-FileHash .\ProfileTools.exe -Algorithm SHA256`
