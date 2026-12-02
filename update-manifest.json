@@ -1,13 +1,13 @@
 {
     "app":  "ProfileTools",
-    "version":  "2612.02.01",
-    "fileVersion":  "2612.2.1.0",
-    "published":  "2026-12-02T06:48:18Z",
-    "notes":  "Features\n- Profile Folder Sizes: a Format column - VHDX, VHD, or VHDX / VHD when the folder has both",
+    "version":  "2612.02.02",
+    "fileVersion":  "2612.2.2.0",
+    "published":  "2026-12-02T09:13:39Z",
+    "notes":  "Features\n- Profile Folder Sizes: the In use column now also works for Windows file servers (needs administrator rights on the server; otherwise it shows ? with the reason)",
     "exe":  {
                 "name":  "ProfileTools.exe",
-                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.02.01/ProfileTools.exe",
-                "sha256":  "07976A961CF4B9BE23AEF9762FDB06C752338F6C668CCE39D8440AF280830BFC",
-                "size":  62201824
+                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.02.02/ProfileTools.exe",
+                "sha256":  "E58C0C3C30A70728C76810738EA347E5DB97FF5AA7196304175E289D1B96D063",
+                "size":  62202416
             }
 }
