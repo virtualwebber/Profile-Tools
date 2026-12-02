@@ -1,13 +1,13 @@
 {
     "app":  "ProfileTools",
-    "version":  "2612.02.02",
-    "fileVersion":  "2612.2.2.0",
-    "published":  "2026-12-02T09:13:39Z",
-    "notes":  "Features\n- Profile Folder Sizes: the In use column now also works for Windows file servers (needs administrator rights on the server; otherwise it shows ? with the reason)",
+    "version":  "2612.02.03",
+    "fileVersion":  "2612.2.3.0",
+    "published":  "2026-12-02T09:18:06Z",
+    "notes":  "",
     "exe":  {
                 "name":  "ProfileTools.exe",
-                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.02.02/ProfileTools.exe",
-                "sha256":  "E58C0C3C30A70728C76810738EA347E5DB97FF5AA7196304175E289D1B96D063",
-                "size":  62202416
+                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.02.03/ProfileTools.exe",
+                "sha256":  "D7EA2D4934052F7E942A4FC3732534C84B758C1C43BCAC5E5046B59246C0625D",
+                "size":  62202752
             }
 }
