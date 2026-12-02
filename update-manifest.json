@@ -1,13 +1,13 @@
 {
     "app":  "ProfileTools",
-    "version":  "2612.01.01",
-    "fileVersion":  "2612.1.1.0",
-    "published":  "2026-12-01T16:53:51Z",
-    "notes":  "Features\n- Profile Folder Sizes: an In use column (Azure Files) - Not in use, or In use (Standard) / In use (Cloud Cache) when a session host has the profile open; Refresh in use re-checks without rescanning",
+    "version":  "2612.02.01",
+    "fileVersion":  "2612.2.1.0",
+    "published":  "2026-12-02T06:48:18Z",
+    "notes":  "Features\n- Profile Folder Sizes: a Format column - VHDX, VHD, or VHDX / VHD when the folder has both",
     "exe":  {
                 "name":  "ProfileTools.exe",
-                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.01.01/ProfileTools.exe",
-                "sha256":  "01880AA2E3EA0F2FED49EEA418BA0BCDE475B2CDB72AE7E99A9C6F15AEB6DA10",
-                "size":  62201424
+                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.02.01/ProfileTools.exe",
+                "sha256":  "07976A961CF4B9BE23AEF9762FDB06C752338F6C668CCE39D8440AF280830BFC",
+                "size":  62201824
             }
 }
