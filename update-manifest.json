@@ -1,13 +1,13 @@
 {
     "app":  "ProfileTools",
-    "version":  "2612.07.01",
-    "fileVersion":  "2612.7.1.0",
-    "published":  "2026-12-07T13:21:23Z",
-    "notes":  "Features\n- What\u0027s using space: right-click a profile in Profile Folder Sizes to look inside its container, biggest folders and files first (needs administrator)",
+    "version":  "2612.07.02",
+    "fileVersion":  "2612.7.2.0",
+    "published":  "2026-12-07T16:28:20Z",
+    "notes":  "Features\n- Sign in again button when start-up fails with the wrong account or tenant\n\nFixes\n- Containers: sorting by size now orders by value, not text",
     "exe":  {
                 "name":  "ProfileTools.exe",
-                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.07.01/ProfileTools.exe",
-                "sha256":  "5F56FFCE21D7971FDB9E647D6099D61AF29E45A4CBDA5AC7DE9C1E32D5DDC848",
-                "size":  62208240
+                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.07.02/ProfileTools.exe",
+                "sha256":  "5F9855814B51BE013F69BEBCE13C75A032AF89038FCF3EA9DC1701C0A5C14E78",
+                "size":  62208712
             }
 }
