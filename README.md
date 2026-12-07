@@ -1,6 +1,6 @@
-# AVD Profile Tools 2612.03.01
+# AVD Profile Tools 2612.07.01
 
-**Release Date** 3 December 2026
+**Release Date** 7 December 2026
 
 ---
 
@@ -40,11 +40,11 @@ Digitally signed using DigiCert.
 
 **Checksums**
 
-SHA256 - FC0EE2B06D881656D0C3221D18F63C23FB3489E3F52C9BF351669D6F89EE40AE
+SHA256 - 5F56FFCE21D7971FDB9E647D6099D61AF29E45A4CBDA5AC7DE9C1E32D5DDC848
 
 **VirusTotal Result**
 
-https://www.virustotal.com/gui/file/fc0ee2b06d881656d0c3221d18f63c23fb3489e3f52c9bf351669d6f89ee40ae/detection
+https://www.virustotal.com/gui/file/5f56ffce21d7971fdb9e647d6099d61af29e45a4cbda5ac7de9c1e32d5ddc848/detection
 
 0 malicious / 0 suspicious of 66 engines
 

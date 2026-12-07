@@ -1,13 +1,13 @@
 {
     "app":  "ProfileTools",
-    "version":  "2612.03.01",
-    "fileVersion":  "2612.3.1.0",
-    "published":  "2026-12-03T09:46:42Z",
-    "notes":  "Fixes\n- Profile Folder Sizes: Refresh in use also updates the Standard / Cloud Cache label of the profiles that are in use (it showed only \"In use\" until a rescan)",
+    "version":  "2612.07.01",
+    "fileVersion":  "2612.7.1.0",
+    "published":  "2026-12-07T13:21:23Z",
+    "notes":  "Features\n- What\u0027s using space: right-click a profile in Profile Folder Sizes to look inside its container, biggest folders and files first (needs administrator)",
     "exe":  {
                 "name":  "ProfileTools.exe",
-                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.03.01/ProfileTools.exe",
-                "sha256":  "FC0EE2B06D881656D0C3221D18F63C23FB3489E3F52C9BF351669D6F89EE40AE",
-                "size":  62203664
+                "url":  "https://github.com/virtualwebber/Profile-Tools/releases/download/v2612.07.01/ProfileTools.exe",
+                "sha256":  "5F56FFCE21D7971FDB9E647D6099D61AF29E45A4CBDA5AC7DE9C1E32D5DDC848",
+                "size":  62208240
             }
 }
